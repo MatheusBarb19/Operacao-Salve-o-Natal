@@ -114,7 +114,8 @@ Também foi uma oportunidade de experimentar o desenvolvimento de jogos utilizan
 
 ## 📸 Demonstração
 
-<img src="">
+<img src="./images/fase-krampus.png">
+<img src="./images/fase 1.png">
 
 ## 👨‍💻 Desenvolvedor
 
