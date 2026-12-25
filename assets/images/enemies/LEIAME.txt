@@ -1,0 +1,1 @@
+Graficos e sons sao gerados por codigo (Canvas e Web Audio).

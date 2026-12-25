@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Operação: Salve o Natal! Um jogo de plataforma natalino.">
+  <title>Operação: Salve o Natal!</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Operação Salve o Natal">
+        <span class="brand-icon">🎄</span>
+        <span>OPERAÇÃO <strong>SALVE O NATAL!</strong></span>
+      </a>
+      <span class="edition">EDIÇÃO ESPECIAL • 2026</span>
+    </header>
+
+    <section class="game-card" aria-label="Jogo Operação Salve o Natal">
+      <div class="hud" id="hud"></div>
+<div class="canvas-wrap">
+        <canvas id="game" width="960" height="540" aria-label="Área do jogo"></canvas>
+        <div id="bossbar" hidden>Krampus<i><b></b></i></div>
+<div class="overlay" id="screen">
+          <div class="overlay-panel">
+            <div class="snowflake">❄</div>
+            <p class="eyebrow">UMA AVENTURA DE NATAL</p>
+            <h1 id="overlayTitle">Operação:<br><span>Salve o Natal!</span></h1>
+            <p id="overlayText">O duende Resmungo está roubando os presentes! Ajude o Papai Noel a recuperá-los antes que seja tarde demais.</p>
+            <button id="go" class="primary-button">🎅 COMEÇAR A JOGAR</button>
+            <small class="hint">Use ← → ou A / D para andar e ESPAÇO para pular.</small>
+          </div>
+        </div>
+      </div>
+
+      <nav><button class="primary-button" data-k="left">◀</button><button class="primary-button" data-k="right">▶</button><button class="primary-button" data-k="jump">Pular</button>
+<button class="primary-button" id="pause">Pausar</button><button class="primary-button" id="restart">Reiniciar</button><button class="primary-button" id="mute">Som: ligado</button></nav>
+<footer class="game-footer">
+        <span>🎮 <b>CONTROLES:</b> ← → mover &nbsp; | &nbsp; ESPAÇO pular &nbsp; | &nbsp; ESC pausar</span>
+        <span class="status" id="status">Pronto para salvar o Natal?</span>
+      </footer>
+    </section>
+
+    <section class="intro">
+      <div><span class="intro-icon">🎅</span><div><h2>Sua missão</h2><p>Recupere os presentes, desvie dos perigos e não deixe o Resmungo atrapalhar a entrega!</p></div></div>
+      <div><span class="intro-icon">⭐</span><div><h2>Desafio progressivo</h2><p>A cada fase, o Resmungo fica mais rápido e o desafio aumenta. Você consegue salvar o Natal?</p></div></div>
+      <div><span class="intro-icon">💻</span><div><h2>Projeto de programação</h2><p>Feito com HTML, CSS e JavaScript usando a Canvas API.</p></div></div>
+    </section>
+    <p class="copyright">Desenvolvido com ☕, código e espírito natalino.</p>
+  </main>
+  <script src="js/audio.js"></script>
+<script src="js/physics.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/player.js"></script>
+<script src="js/enemies.js"></script>
+<script src="js/boss.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
