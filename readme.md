@@ -114,7 +114,7 @@ Também foi uma oportunidade de experimentar o desenvolvimento de jogos utilizan
 
 ## 📸 Demonstração
 
-Adicione aqui imagens ou GIFs mostrando o funcionamento do jogo.
+<img src="">
 
 ## 👨‍💻 Desenvolvedor
 
