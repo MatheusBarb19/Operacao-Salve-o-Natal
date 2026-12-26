@@ -114,8 +114,10 @@ Também foi uma oportunidade de experimentar o desenvolvimento de jogos utilizan
 
 ## 📸 Demonstração
 
-<img src="./images/fase-krampus.png" width="500">
-<img src="./images/fase 1.png" width="500">
+<p align="center">
+  <img src="./images/fase-1.png" width="49%" alt="Fase 1: Vila Natalina">
+  <img src="./images/fase-krampus.png" width="49%" alt="Batalha contra o Krampus">
+</p>
 
 ## 👨‍💻 Desenvolvedor
 
