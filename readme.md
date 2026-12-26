@@ -137,5 +137,7 @@ Desenvolvido por **Matheus Barbosa**.
 </p>
 
 <p align="center">
-  [JOGUE AQUI!] (https://matheusbarb19.github.io/Operacao-Salve-o-Natal/)
+  <a href="https://matheusbarb19.github.io/Operacao-Salve-o-Natal/">
+    <img src="https://img.shields.io/badge/🎮_JOGUE_AGORA-c93442?style=for-the-badge" alt="Jogue agora">
+  </a>
 </p>
