@@ -115,8 +115,8 @@ Também foi uma oportunidade de experimentar o desenvolvimento de jogos utilizan
 ## 📸 Demonstração
 
 <p align="center">
-  <img src="./images/fase 1.png" width="51%" alt="Fase 1: Vila Natalina">
-  <img src="./images/fase-krampus.png" width="49%" alt="Batalha contra o Krampus">
+  <img src="./images/fase 1.png" height="230" alt="Fase 1: Vila Natalina">
+  <img src="./images/fase-krampus.png" height="230" alt="Batalha contra o Krampus">
 </p>
 
 ## 👨‍💻 Desenvolvedor
@@ -134,4 +134,8 @@ Desenvolvido por **Matheus Barbosa**.
 
 <p align="center">
   ⭐ Se gostou do projeto, deixe uma estrela no repositório!
+</p>
+
+<p align="center">
+  [JOGUE AQUI!] (https://matheusbarb19.github.io/Operacao-Salve-o-Natal/)
 </p>
